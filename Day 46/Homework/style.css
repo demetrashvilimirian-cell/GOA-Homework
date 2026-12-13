@@ -1,0 +1,24 @@
+#container{
+    font-family: sans-serif;
+    background-color: aliceblue;
+    width: 400px;
+    height: 450px;
+    gap: 10px;
+    color: blue;
+    font-weight: bold;
+    border: none;
+    border-radius: 15px;
+}
+
+#Message{
+    height: 150px;
+    width: 250px;
+}
+#button{
+    background-color: blue;
+    border: none;
+    border-radius: 15px;
+    color: white;
+    position: absolute;
+    left: 300px;
+}

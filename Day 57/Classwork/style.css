@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap');
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f2f2f2;
+}
+
+main {
+    display: flex;
+    width: 975px;
+    border-radius: 10px;
+}
+
+#SEDANS, #SUVS, #LUXURY {
+    color: #F2F2F2;
+    width: 325px;
+    height: 525px;
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+#SEDANS {
+    background-color: #E28525;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+#SUVS {
+    background-color: #016972;
+}
+
+#LUXURY {
+    background-color: #00403F;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.icon {
+    width: 50px;
+    margin-bottom: 35px;
+}
+
+h2 {
+    font-family: "Big Shoulders", sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+p {
+    font-family: 'Lexend Deca', sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    color: #f2f2f2;
+    margin-bottom: 60px;
+    flex-grow: 1;
+}
+
+button {
+    border: 2px solid #f2f2f2;
+    border-radius: 25px;
+    background-color: #f2f2f2;
+    padding: 12px 30px;
+    font-family: 'Lexend Deca', sans-serif;
+    font-size: 15px;
+    transition: all 0.2s ease;
+}
+
+#SEDANS button{
+    color: #E28525;
+}
+#SUVS button {
+    color: #016972; 
+}
+#LUXURY button { 
+    color: #00403F; 
+}
+
+#SEDANS button:hover {
+    background-color: #E28525;
+    color: #f2f2f2;
+}
+
+#SUVS button:hover {
+    background-color: #016972;
+    color: #f2f2f2;
+}
+
+#LUXURY button:hover {
+    background-color: #00403F;
+    color: #f2f2f2;
+}

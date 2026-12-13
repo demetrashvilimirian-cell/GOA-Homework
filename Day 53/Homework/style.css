@@ -1,0 +1,26 @@
+#container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#card1,#card2,#card3{
+    padding: 20px;
+    margin: 15px;
+    background-color: lime;
+    border: none;
+    border-radius: 15px;
+    width: 200px;
+}
+#container2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#hobby1,#hobby2,#hobby3{
+    background-color: skyblue;
+    margin: 10px;
+    padding: 20px;
+    border: none;
+    border-radius: 5px;
+    width: 250px;
+}

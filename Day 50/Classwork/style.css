@@ -1,0 +1,23 @@
+*{
+    padding: 0;
+    margin: 0;
+    width: 200px;
+}
+body{
+    flex-direction: column-reverse;
+    flex-wrap: wrap;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    height: 100vh;
+}
+#main{
+    flex-direction: column;
+    flex-wrap: wrap;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    height: 100vh;
+}

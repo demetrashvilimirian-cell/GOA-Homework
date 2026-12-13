@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Outfit;
+}
+#main{
+    background-color: #15273F;
+    height: 550px;
+    width: 350px;
+    border: none;
+    border-radius: 10px;
+}
+#image{
+    border: none;
+    border-radius: 10px;
+    width: 300px;
+    height: 300px;
+    position: relative;
+    right: -25px;
+    bottom: -25px;
+}
+#h2{
+    color: white;
+    position: relative;
+    bottom: -40px;
+    right: -25px;
+    font-size: 20px;
+}
+#paragraph{
+    color: #6F84A2;
+    width: 300px;
+    position: relative;
+    bottom: -55px;
+    right: -25px;
+}
+#p{
+    color: hsl(178, 100%, 50%);
+    position: relative;
+    right: -25px;
+    bottom: -75px;
+    display: flex;
+    gap: 5px;
+}
+#idk{
+    color: #7F95B3;
+    display: flex;
+    position: relative;
+    right: -235px;
+    bottom: -56px;
+    gap: 5px;
+}
+#clock{
+    height: 15px;
+    width: 15px;
+    position: relative;
+    bottom: -3px;
+}
+#white{
+    color: white;
+    position: relative;
+    bottom: -5px;
+}
+#imagegng{
+    width: 35px;
+    border: 1px solid white;
+    border-radius: 50px;
+    right: 10px;
+}
+#bro{
+    color: #7D93B2;
+    position: relative;
+    bottom: -5px;
+}
+#random{
+    display: flex;
+    position: relative;
+    bottom: -75px;
+    right: -20px;
+    gap: 5px;
+}

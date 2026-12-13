@@ -1,0 +1,43 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#nav-bar{
+    border: 0;
+    color: red;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+    height: 70px;
+    background-color: black;
+}
+button:hover{
+    width: 100px;
+    height: 40px;
+    background-color: black;
+    color: red;
+    transition: 0.5s;
+}
+button{
+    background-color: green;
+}
+#images{
+    display: flex;
+    flex-wrap: wrap;
+}
+img{
+    width: 700px;
+}
+#players{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 200px;
+}
+.players{
+    width: 500px;
+    height: 200px;
+}

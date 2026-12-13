@@ -1,0 +1,71 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#cube{
+    background-color: red;
+    width: 200px;
+    height: 200px;
+}
+#cube:hover{
+    transform: translate(100px);
+    transition: 0.5s;
+}
+#button1:hover{
+    transition: 0.3s;
+    transform: scale(1.2);
+}
+#cube2{
+    background-color: blue;
+    width: 200px;
+    height: 200px;
+}
+#cube2:hover{
+    transform: rotate(45deg);
+    transition: 1s;
+}
+#cube3{
+    width: 200px;
+    height: 200px;
+    background-color: purple;
+}
+#cube3:hover{
+    transform: rotate(90deg) scale(1.2);
+    transition: 1s;
+}
+#button2:hover{
+    color: red;
+    transform: scale(1.2) translateY(100px);
+    transition: 0.8s;
+}
+#color1{
+    background-color: red;
+    width: 200px;
+    height: 200px;
+}
+#color1:hover{
+    transform: translate(30px) scale(1.2) rotate(45deg);
+    transition: 1.5s;
+    background-color: black;
+}
+#color2{
+    background-color: green;
+    width: 200px;
+    height: 200px;
+}
+#color2:hover{
+    transform: translate(30px) scale(1.2) rotate(45deg);
+    transition: 1.5s;
+    background-color: black;
+}
+#color3{
+    background-color: blue;
+    width: 200px;
+    height: 200px;
+}
+#color3:hover{
+    transform: translate(30px) scale(1.2) rotate(45deg);
+    transition: 1.5s;
+    background-color: black;
+}

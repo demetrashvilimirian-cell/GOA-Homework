@@ -1,0 +1,66 @@
+body {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 50px;
+}
+
+div {
+    width: 100px;
+    height: 100px;
+    transition: transform 0.3s ease;
+}
+
+#box1 {
+    background-color: green;
+}
+
+#box1:hover {
+    transform: scale(1.3);
+}
+
+#box2 {
+    background-color: orange;
+}
+
+#box2:hover {
+    transform: rotate(45deg);
+}
+
+#box3 {
+    background-color: red;
+}
+
+#box3:hover {
+    transform: translateX(50px);
+}
+
+#box4 {
+    width: 150px;
+    height: 80px;
+    background-color: blue;
+}
+
+#box4:hover {
+    transform: scaleX(1.5);
+}
+
+#box5 {
+    background-color: red;
+}
+
+#box5:hover {
+    transform: scaleY(1.5);
+}
+#box6{
+    background-color: green;
+}
+#box6:hover{
+    transform: translateY(50px)
+}
+#box7{
+    background-color: yellow;
+}
+#box7:hover{
+    transform: rotate(90deg);
+}

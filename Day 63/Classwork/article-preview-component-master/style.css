@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ECF2F8;
+    font-family: Manrope;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+#container {
+    display: flex;
+    max-width: 730px;
+    background-color: #ffffff;
+    border-radius: 10px;
+}
+#img {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+#info {
+    padding: 32px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+h1 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #48556A;
+    margin-bottom: 12px;
+}
+
+#text {
+    font-size: 13px;
+    font-weight: 500;
+    color: #6E8098;
+    margin-bottom: 20px;
+}
+
+.card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.author-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+#randomgirl {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+#idkbru {
+    font-size: 13px;
+    font-weight: 700;
+    color: #48556A;
+}
+
+.date {
+    font-size: 13px;
+    color: #9DAEC2;
+}
+
+.share-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: none;
+    background-color: #ECF2F8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
